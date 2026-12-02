@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Doyang</string>
+
+    <!-- pantalla de inicio -->
+    <string name="titulo_iniciar_sesion">Iniciar sesión</string>
+    <string name="etiqueta_usuario">Usuario</string>
+    <string name="etiqueta_contrasena">Contraseña</string>
+    <string name="mostrar">Mostrar</string>
+    <string name="ocultar">Ocultar</string>
+    <string name="boton_acceder">ACCEDER</string>
+    <string name="olvidaste_contrasena">¿Olvidaste tu contraseña?</string>
+    <string name="descripcion_logo">Logo de Doyang Taekwondo Koreano Mexicano</string>
+    <string name="descripcion_fondo">Dos competidores de taekwondo en combate</string>
+
+    <!-- datos del Datasource -->
+    <string name="campeonato_actual">Nacional 2026</string>
+    <string name="actividad_formas">Formas</string>
+    <string name="actividad_combate">Combate</string>
+    <string name="actividad_bongsoul">Bongsoul</string>
+    <string name="medalla_oro">Oro</string>
+    <string name="medalla_plata">Plata</string>
+    <string name="medalla_bronce">Bronce</string>
+
+    <!--pantalla Mis medallas (%1$s se reemplaza con el usuario) -->
+    <string name="saludo_usuario">Hola, %1$s</string>
+    <string name="dojang_unidad">Dojang · Unidad Centro</string>
+    <string name="titulo_mis_medallas">Mis medallas</string>
+    <string name="ultimo_registro">ÚLTIMO REGISTRO</string>
+    <string name="registro_formato">%1$s · %2$s</string>
+    <string name="boton_registrar_medalla">+ Registrar medalla</string>
+    <string name="boton_ver_historial">Ver historial</string>
+
+    <!-- Ppantalla Registrar medalla -->
+    <string name="titulo_registrar_medalla">Registrar medalla</string>
+    <string name="subtitulo_nuevo_resultado">Nuevo resultado</string>
+    <string name="etiqueta_campeonato">Campeonato</string>
+    <string name="etiqueta_actividad">Actividad</string>
+    <string name="etiqueta_medalla">Medalla obtenida</string>
+    <string name="boton_guardar_medalla">Guardar medalla</string>
+    <string name="volver">Volver</string>
+
+    <!-- Medallas por alumno -->
+    <string name="titulo_medallas_alumnos">Medallas por alumno</string>
+    <string name="cinta_blanca">Cinta blanca</string>
+    <string name="cinta_amarilla">Cinta amarilla</string>
+    <string name="cinta_verde">Cinta verde</string>
+    <string name="cinta_azul">Cinta azul</string>
+    <string name="cinta_roja">Cinta roja</string>
+    <string name="cinta_negra">Cinta negra</string>
+    <string name="alumno1_nombre">Ana López</string>
+    <string name="alumno2_nombre">Carlos Méndez</string>
+    <string name="alumno3_nombre">Daniela Ruiz</string>
+    <string name="alumno4_nombre">Emilio Torres</string>
+    <string name="alumno5_nombre">Fernanda Soto</string>
+    <string name="alumno6_nombre">Gael Hernández</string>
+    <string name="alumno7_nombre">Valeria Cruz</string>
+    <string name="alumno8_nombre">Diego Ramírez</string>
+    <string name="alumno9_nombre">Sofía Morales</string>
+    <string name="alumno10_nombre">Mateo Castillo</string>
+    <string name="alumno11_nombre">Camila Ortega</string>
+    <string name="alumno12_nombre">Santiago Vargas</string>
+    <string name="alumno13_nombre">Regina Flores</string>
+    <string name="alumno14_nombre">Leonardo Reyes</string>
+    <string name="alumno15_nombre">Ximena Jiménez</string>
+    <string name="alumno16_nombre">Sebastián Aguilar</string>
+    <string name="alumno17_nombre">Renata Navarro</string>
+    <string name="alumno18_nombre">Axel Domínguez</string>
+    <string name="alumno19_nombre">Paulina Silva</string>
+    <string name="alumno20_nombre">Héctor Mendoza</string>
+</resources>
